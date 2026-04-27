@@ -1,0 +1,50 @@
+<?php
+
+return [
+    'dashboard' => [
+        'hello' => 'Habari',
+        'orders' => 'MAAGIZO YANGU',
+        'products' => 'BIDHAA ZANGU',
+        'money' => 'PESA ZANGU',
+        'new_orders' => ':count mpya',
+        'product_count' => 'bidhaa :count',
+        'earnings_month' => 'KES :amount mwezi huu',
+        'call_support' => 'Piga Simu kwa Huduma',
+    ],
+    'orders' => [
+        'new' => 'Mpya',
+        'accepted' => 'Yaliyokubaliwa',
+        'delivered' => 'Yaliyowasilishwa',
+        'completed' => 'Yaliyokamilika',
+        'rejected' => 'Yaliyokataliwa',
+        'buyer' => 'Mnunuzi',
+        'product' => 'Bidhaa',
+        'total' => 'Jumla',
+        'share' => 'Sehemu yako (baada ya ada ya 5%)',
+        'accept' => 'KUBALI AGIZO',
+        'reject' => 'KATAA',
+        'call' => 'PIGIA MNUNUZI',
+        'mark_delivered' => 'WASILISHA BIDHAA',
+        'payout_processing' => 'Malipo yanatumwa kwa M-Pesa yako...',
+        'payout_failed' => 'Malipo yameshindwa. Wasiliana na huduma.',
+    ],
+    'products' => [
+        'add' => 'ONGEZA BIDHAA MPYA',
+        'available' => 'Inapatikana',
+        'unavailable' => 'Haipatikani',
+        'save' => 'Hifadhi Bidhaa',
+        'name' => 'Unauza nini?',
+        'price' => 'Bei (KES)',
+        'unit' => 'Kipimo',
+        'photo' => 'Picha ya Bidhaa',
+    ],
+    'money' => [
+        'total_earnings' => 'Jumla ya mapato mwezi huu',
+        'fee_note' => '(baada ya ada ya jukwaa ya 5%)',
+        'mpesa_note' => 'Pesa hutumwa moja kwa moja kwa M-Pesa yako baada ya kuashiria agizo limewasilishwa. Hakuna haja ya kutoa.',
+        'history' => 'Historia ya Malipo',
+        'date' => 'Tarehe',
+        'order_no' => 'Agizo #',
+        'amount' => 'Kiasi kilichopokelewa',
+    ]
+];

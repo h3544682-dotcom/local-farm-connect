@@ -1,0 +1,50 @@
+<?php
+
+return [
+    'dashboard' => [
+        'hello' => 'Hello',
+        'orders' => 'MY ORDERS',
+        'products' => 'MY PRODUCTS',
+        'money' => 'MY MONEY',
+        'new_orders' => ':count new',
+        'product_count' => ':count products',
+        'earnings_month' => 'KES :amount this month',
+        'call_support' => 'Call Support',
+    ],
+    'orders' => [
+        'new' => 'New',
+        'accepted' => 'Accepted',
+        'delivered' => 'Delivered',
+        'completed' => 'Completed',
+        'rejected' => 'Rejected',
+        'buyer' => 'Buyer',
+        'product' => 'Product',
+        'total' => 'Total',
+        'share' => 'Your share (after 5% fee)',
+        'accept' => 'ACCEPT ORDER',
+        'reject' => 'REJECT',
+        'call' => 'CALL BUYER',
+        'mark_delivered' => 'MARK AS DELIVERED',
+        'payout_processing' => 'Payment is being sent to your M-Pesa...',
+        'payout_failed' => 'Payment failed. Contact support.',
+    ],
+    'products' => [
+        'add' => 'ADD NEW PRODUCT',
+        'available' => 'Available',
+        'unavailable' => 'Unavailable',
+        'save' => 'Save Product',
+        'name' => 'What are you selling?',
+        'price' => 'Price (KES)',
+        'unit' => 'Unit',
+        'photo' => 'Photo of Product',
+    ],
+    'money' => [
+        'total_earnings' => 'Total earnings this month',
+        'fee_note' => '(after platform fee of 5%)',
+        'mpesa_note' => 'Money is sent automatically to your M-Pesa after you mark an order as delivered. No need to withdraw.',
+        'history' => 'Payout History',
+        'date' => 'Date',
+        'order_no' => 'Order #',
+        'amount' => 'Amount received',
+    ]
+];

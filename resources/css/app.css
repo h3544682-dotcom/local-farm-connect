@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary: #059669;
+    --primary-dark: #065f46;
+    --secondary: #fbbf24;
+    --accent: #f87171;
+    --bg-light: #f9fafb;
+    --glass: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-light);
+    color: #1f2937;
+}
+
+.glass-morphism {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.premium-gradient {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+}
+
+.farmer-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.farmer-card:active {
+    transform: scale(0.95);
+}
+
+.btn-premium {
+    @apply px-6 py-3 rounded-xl font-semibold transition-all duration-200 active:scale-95;
+}
+
+.btn-primary {
+    @apply btn-premium bg-emerald-600 text-white hover:bg-emerald-700 shadow-lg shadow-emerald-200;
+}
+
+.btn-secondary {
+    @apply btn-premium bg-amber-400 text-amber-900 hover:bg-amber-500 shadow-lg shadow-amber-100;
+}
+
+.input-premium {
+    @apply w-full px-4 py-3 rounded-xl border-gray-200 focus:border-emerald-500 focus:ring-emerald-500 transition-all;
+}
